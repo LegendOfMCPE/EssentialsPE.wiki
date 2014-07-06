@@ -13,7 +13,7 @@ Here we list all the available commands of EssentialsPE and their functions, let
 |KickAll|Kick all the players, except the sender|/kickall [reason]|**Not available**|
 |More|Get a stack of the item you're holding|/more|**Not available**|
 |Nick|Change your name in-game|/nick <nick> [player]|nickname|
-|RealName|See a player's realname|/realname <player>|
+|RealName|See a player's realname|/realname <player>|**Not available**|
 |Repair|Repair the item you're holding|/repair|fix|
 |Seen|See the last time that a player was online|/seen <player>|**Not available**|
 |SetSpawn|Change your server main spawn point|/setspawn|**Not available**|
