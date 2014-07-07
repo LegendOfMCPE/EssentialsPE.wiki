@@ -18,4 +18,4 @@
 |Seen|See the last time that a player was online|/seen <player>|**Not available**|
 |SetSpawn|Change your server main spawn point|/setspawn|**Not available**|
 |Top|Teleport to the highest block above you|/top|**Not available**|
-***Also check out the list of permission nodes :smiley_cat:***
+***Also check out the [list](https://github.com/LegendOfMCPE/EssentialsPE/wiki/Permission-Nodes-List) of permission nodes :smiley_cat:***
