@@ -29,3 +29,5 @@ To start talking with colors you should use a prefix (``&``) and then specify th
 |r|Reset|
 
 > To see a detailed description on how colors work on Minecraft, got to [Minecraft Wiki](http://minecraft.gamepedia.com/Formatting_codes)
+
+**Remember! Colors aren't implemented on MinecraftPE yet! Color will still work on Console and (if you use [BigBrother](https://github.com/shoghicp/BigBrother)) in Minecraft PC**
