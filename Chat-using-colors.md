@@ -2,6 +2,7 @@ Formatting codes are a popular feature of Minecraft Bukkit servers, they allow p
 
 How to:
 To start talking with colors you should use a prefix (``&``) and then specify the color code, here you have the list of codes:
+
 |Code|Color*/*Format|
 |----|-----|
 |0|Black|
