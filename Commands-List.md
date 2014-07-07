@@ -1,5 +1,5 @@
-### Welcome to the _Commands_ Page!
-### Here we list all the available commands of EssentialsPE and their functions, let's start!
+##### Welcome to the _Commands_ Page!
+##### Here we list all the available commands of EssentialsPE and their functions, let's start!
 
 |Command|Description|Usage|Aliases|
 |-------|-----------|-----|-------|
@@ -18,4 +18,4 @@
 |Seen|See the last time that a player was online|/seen <player>|**Not available**|
 |SetSpawn|Change your server main spawn point|/setspawn|**Not available**|
 |Top|Teleport to the highest block above you|/top|**Not available**|
-***Also check out the [list](https://github.com/LegendOfMCPE/EssentialsPE/wiki/Permission-Nodes-List) of permission nodes :smiley_cat:***
+> ***Also check out the [list](https://github.com/LegendOfMCPE/EssentialsPE/wiki/Permission-Nodes-List) of permission nodes :smiley_cat:***
