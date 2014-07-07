@@ -1,1 +1,1 @@
-### All the permission nodes can be found [here](https://github.com/LegendOfMCPE/EssentialsPE/blob/master/plugin.yml#8)!
+### All the permission nodes can be found [here](https://github.com/LegendOfMCPE/EssentialsPE/blob/master/plugin.yml#L8)!
