@@ -17,7 +17,7 @@
 |More|Get a stack of the item you're holding|/more|**Not available**|
 |Mute|Prevent a player to chat|/mute <player>|silence|
 |Nick|Change your name in-game|/nick <nick> [player]|nickname|
-|PvP|Prevent you to take PvP damage|/pvp <on|off>|**Not Available**|
+|PvP|Prevent you to take PvP damage|/pvp <on/off>|**Not Available**|
 |RealName|See a player's realname|/realname <player>|**Not available**|
 |Repair|Repair the item you're holding|/repair|fix|
 |Seen|See the last time that a player was online|/seen <player>|**Not available**|
