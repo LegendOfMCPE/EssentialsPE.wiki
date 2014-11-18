@@ -30,4 +30,4 @@ To start talking with colors you should use a prefix (``&``) and then specify th
 
 > To see a detailed description on how colors work on Minecraft, got to [Minecraft Wiki](http://minecraft.gamepedia.com/Formatting_codes)
 
-**Remember! Colors aren't implemented on Minecraft PE yet! Color will still work on Console and (if you use [BigBrother](https://github.com/shoghicp/BigBrother)) in Minecraft PC**
+**Remember! Colors aren't implemented on Minecraft PE yet! However, colors will still work on Console and (if you use [BigBrother](https://github.com/shoghicp/BigBrother)) in Minecraft PC**
