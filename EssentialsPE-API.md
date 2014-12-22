@@ -1,0 +1,22 @@
+``EssentialsPE`` has an incredible amount of features, but the main on what those features work is because of its easy to use API. ``EssentialsPE`` provides a custom API for external developers to make it easy to integrate this awesome plugin with other projects for ``PocketMine-MP``.
+
+> Please visit the next link to see how does our developers like to access this API: 
+
+Here you have a cheat sheet of the different sections of the API, each one of them point to different type of uses; from AFK status, to Vanishing players on the server.
+
+|Section|Usage|
+|-------|-----|
+|General|Some functions that doesn't have a special category, but they're useful anyways|
+|Sessions|Manage player's session features like ``AFK``, ``God`` or ``Vanish`` modes|
+|AFK|Manage the different features of the ``Aways of The Keyboard`` status|
+|Back|Let a player go back to the last position before any teleport|
+|God mode|Makes a player invincible|
+|Homes|Manage custom private locations for a player|
+|Mute|Ban anyone from the chat|
+|Nicks|Manage custom display names for a player|
+|PowerTool|Manage custom commands or chat macros assigned to a specific item (per player)|
+|Player vs Player (``PvP``)|Let (or not) players fight with others|
+|Teleport Requests|Manage the different types of teleport requests between two players (or a list of players)|
+|Unlimited mode|Allow players to place unlimited blocks|
+|Vanish mode|Makes a player invisible to others|
+|Warps|Manage custom global locations for the server|
