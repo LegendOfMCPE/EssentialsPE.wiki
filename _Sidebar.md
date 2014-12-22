@@ -10,7 +10,7 @@
   + Mute
   + Nicks
   + PowerTool
-  + Player vs Player (Aka ``PvP``)
+  + Player vs Player (``PvP``)
   + Teleport Requests
   + Unlimited mode
   + Vanish mode
