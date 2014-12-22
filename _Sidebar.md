@@ -1,5 +1,4 @@
 * [Home](https://github.com/LegendOfMCPE/EssentialsPE/wiki)
-* [Tutorial] How to access to EssentialsPE with PocketMine-MP
 * [API](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API)
   + General
   + Sessions
