@@ -1,0 +1,1 @@
+Copyright &copy; LegendOfMCPE 2014
