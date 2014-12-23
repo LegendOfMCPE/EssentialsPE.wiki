@@ -1,6 +1,6 @@
 ``EssentialsPE`` has an incredible amount of features, but the main on what those features work is because of its easy to use API. ``EssentialsPE`` provides a custom API for external developers to make it easy to integrate this awesome plugin with other projects for ``PocketMine-MP``.
 
-> Please visit the next link to see how does our developers like to access this API: 
+> Please visit the **[THIS LINK](https://github.com/LegendOfMCPE/EssentialsPE/wiki/%5BTutorial%5D-How-to-access-EssentialsPE's-API-withPocketMine-MP)** to see how does our developers like to access this API: 
 
 Here you have a cheat sheet of the different sections of the API, each one of them point to different type of uses; from AFK status, to Vanishing players on the server.
 
