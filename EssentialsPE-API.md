@@ -21,6 +21,7 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 |Vanish mode|Makes a player invisible to others|
 |Warps|Manage custom global locations for the server|
 
+
 =
 
 ### Sessions API
@@ -31,16 +32,22 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 * ``createSession()`` Creates a new session for a player using the configuration needed.
  + Parameters: ``Player`` The player to work over.
 
+
 * ``removeSession()`` Removes an existing session of a player.
  + Parameters: ``Player`` The player to work over.
 
+
 * ``setSession()`` Modify a value from the session of a specific player.
  + Parameters:
-   - ``Player`` The player to work on
-   - ``key`` The key to modify
-   - ``value`` The new value of the key
+   - ``Player`` The player to work on.
+
+   - ``key`` The key to modify.
+
+   - ``value`` The new value of the key.
+
 
 * ``getSession()`` Get the actual value of a key, extracted from the session of a specific player.
  + Parameters:
    - ``Player`` The player to work on.
-   - ``key`` The key to get
+
+   - ``key`` The key to get.
