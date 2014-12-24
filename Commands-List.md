@@ -41,25 +41,35 @@
 |World|Teleport to anothe world|/world <world name>|**Not Available**|
 
 ###### Home commands
+|Command|Description|Usage|Aliases|
+|-------|-----------|-----|-------|
 |DelHome|Removes a home|/delhome <name>|remhome, removehome|
 |Home|Teleport to a home|/home [name]|homes|
 |SetHome|Creates or updates a home position|/sethome <name>|createhome|
 
 ###### PowerTool commands
+|Command|Description|Usage|Aliases|
+|-------|-----------|-----|-------|
 |PowerTool|Toogle PowerTool on the item you're holding|/powertool <command/c:chat macro> <arguments ...>|pt|
 |PowerToolToogle|Disable PowerTool from all the items|/powertooltoogle|ptt, pttoogle|
 
 ###### Teleport commands
+|Command|Description|Usage|Aliases|
+|-------|-----------|-----|-------|
 |TPAll|Teleports all the players to another player|/tpall [player]|**Not Available|
 |TPHere|Teleport a player to you|/tphere <player>|s|
 
 ###### Teleport Requests' commands
+|Command|Description|Usage|Aliases|
+|-------|-----------|-----|-------|
 |TPA|Asks the player if you can teleport to them|/tpa <player>|call, tpask|
 |TPAHere|Request a player to teleport to your position|/tpahere <player>|**not Available**|
 |TPAccept|Accept a teleport request|/tpaccept [player]|tpyes|
 |TPDeny|Decline a Teleport Request|/tpdeny [player]|tpno|
 
 ###### Warp commands
+|Command|Description|Usage|Aliases|
+|-------|-----------|-----|-------|
 |DelWarp|Delete a warp|/delwarp <name>|remwarp, removewarp, closewarp|
 |SetWarp|Create a warp (or update it)|/setwarp <name>|openwarp, createwarp|
 |Warp|Teleport to a warp|/warp <name> [player]|warps|
