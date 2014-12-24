@@ -1,4 +1,5 @@
 * [Home](https://github.com/LegendOfMCPE/EssentialsPE/wiki)
+* [Features](https://github.com/LegendOfMCPE/EssentialsPE/wiki/Current-Features)
 * [API](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API)
   + General
   + Sessions
