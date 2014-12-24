@@ -16,22 +16,30 @@ Also you will need to import EssentialsPE's PHAR file (or just the ``Loader.php`
 
 ![](https://github.com/LegendOfMCPE/Images-xD/blob/master/EssentialsPE/Create_getEssentialsPEAPI()_function.PNG)
 
-* Verify that it is working:
-  - Using Pocketmine's ``isPluginEnabled()`` function let's see if EssentialsPE is loaded, enabled and ready to use:
+* Create the base variable:
+  - Lets create a variable that uses PocketMine's ``getPlugin()`` function.
 
-![](https://github.com/LegendOfMCPE/Images-xD/blob/master/EssentialsPE/Verify_that_EssentialsPE_is_Loaded.PNG)
 
-* Return values:
-  - Now lets return some values. ``If`` the plugin is loaded, return EssentialsPE's API using Pocketmine's ``getPlugin`` function; else it will return ``false``:
 
-![](https://github.com/LegendOfMCPE/Images-xD/blob/master/EssentialsPE/Return_Values.PNG)
+* Verify that ``EssentialsPE`` is working:
+  - The ``getPlugin()`` function can return ``false`` or a ``Plugin Object`` so we will check it with anticipation.
+    + First checkout that the value of the variable (returned by the ``getPlugin()`` function) is a ``Plugin Object``:
 
-* Specify the correct function parameters and values:
-  - This comments will allow our plugin to understand what values are returned and how to interpret them:
+    
+    + Then let's check if the ``Plugin Object`` has been enabled by PocketMine:
 
-![](https://github.com/LegendOfMCPE/Images-xD/blob/master/EssentialsPE/Specify_Returning_Values.PNG)
+    
 
-* Enjoy!:
-  - Now you can use the ``getEssentialsPEAPI()`` functions to use EssentialsPE's API with your plugin:
+* Add the returning values:
+  - At this point we will add the specific values to be returned. A ``false`` value if ``EssentialsPE`` is not available, or the ``EssentialsPE`` API if it is available.
 
-![](https://github.com/LegendOfMCPE/Images-xD/blob/master/EssentialsPE/Play_With_EssentialsPE_API.PNG)
+
+
+* Specify the values to be returned:
+  - The _PHP Comments_ allow the code to understand its own functions, to see what _Parameters_ it requires and what type of values it could return.
+
+
+
+* Enjoy the API!
+  - Now you will be able to use ``EssentialsPE``'s API by calling the newly generated ``getEssentialsPEAPI()`` function!
+
