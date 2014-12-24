@@ -1,3 +1,7 @@
+**If you want to see a command list, please come [HERE](https://github.com/LegendOfMCPE/EssentialsPE/wiki/Commands-List)** 
+
+=
+
 EssentialsPE currently supports the following list of features:
 
 * AFK mode
