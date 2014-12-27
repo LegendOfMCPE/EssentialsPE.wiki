@@ -262,15 +262,38 @@ Here you have a list of permission nodes, and how to use them!
 =
 ``essentials.top``: Teleport to the highest spot at your position.
 
+#### Trees
+=
+***(Coming Soon!)*** ``essentials.bigtree``: Allow to place a big tree where you're looking at.
+
+***(Coming Soon!)*** ``essentials.tree``: Allow to place a _normal_ tree where you're looking at.
+
 #### Unlimited mode
 =
 ``essentials.unlimited``: Enable the _Unlimited placing of Blocks_ mode.
+
 ``essentials.unlimited.other``: Enable the _Unlimited mode_ for other players.
 
 #### Vanish mode
 =
-``essentials.``: 
+``essentials.vanish``: Hide yourself from other players!
 
-#### Trees
-***(Coming Soon!)*** ``essentials.bigtree``: Allow to place a big tree where you're looking at.
-***(Coming Soon!)*** ``essentials.tree``: Allow to place a _normal_ tree where you're looking at.
+``essentials.vanish.other``: Hide another player.
+
+``essentials.vanish.pvp``: Allow vanished players to attack other players.
+
+#### Warps
+=
+``essentials.delwarp``: Removes a warp.
+
+``essentials.setwarp``: Create or update the position of a warp.
+
+``essentials.warp``: Access to the _/warp_ command.
+
+``essentials.warps.*``: Access to any warp.
+
+``essentials.warps.[warp name]``: Access to the specified warp.
+
+#### World
+=
+``essentials.world``: Teleport to another world, if exists.
