@@ -74,4 +74,4 @@
 |SetWarp|Create a warp (or update it)|/setwarp ~name~|openwarp, createwarp|
 |Warp|Teleport to a warp|/warp ~name~ [player]|warps|
 
-> ***Also check out the [permission node list](https://github.com/LegendOfMCPE/EssentialsPE/blob/master/plugin.yml#L9) :smiley_cat:***
+> ***Also check out the [permission node list](https://github.com/LegendOfMCPE/EssentialsPE/wiki/Permission-Nodes) :smiley_cat:***
