@@ -6,11 +6,11 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 
 |Section|Usage|
 |-------|-----|
-|**[General](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#general-api)**|Some functions that doesn't have a special category, but they're useful anyways|
-|**[Sessions](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#sessions-api)**|Manage player's session features like ``AFK``, ``God`` or ``Vanish`` modes|
-|[AFK](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#afk-api)|Manage the different features of the ``Aways of The Keyboard`` status|
-|[Back](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#back-api)|Let a player go back to the last position before any teleport|
-|[Entities](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#entities-api)|EssentialsPE's special management of entities|
+|[**General**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#general-api)|Some functions that doesn't have a special category, but they're useful anyways|
+|[**Sessions**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#sessions-api)|Manage player's session features like ``AFK``, ``God`` or ``Vanish`` modes|
+|[**AFK**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#afk-api)|Manage the different features of the ``Aways of The Keyboard`` status|
+|[**Back**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#back-api)|Let a player go back to the last position before any teleport|
+|[**Entities**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#entities-api)|EssentialsPE's special management of entities|
 |God mode|Makes a player invincible|
 |Homes|Manage custom private locations for a player|
 |Mute|Ban anyone from the chat|
