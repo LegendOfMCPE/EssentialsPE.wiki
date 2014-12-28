@@ -11,15 +11,15 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 |[**AFK**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#afk-api)|Manage the different features of the ``Aways of The Keyboard`` status|
 |[**Back**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#back-api)|Let a player go back to the last position before any teleport|
 |[**Entities**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#entities-api)|EssentialsPE's special management of entities|
-|God mode|Makes a player invincible|
+|[**God mode**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#god-api)|Makes a player invincible|
 |Homes|Manage custom private locations for a player|
-|Mute|Ban anyone from the chat|
+|[**Mute**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#mute-api)|Ban anyone from the chat|
 |Nicks|Manage custom display names for a player|
 |PowerTool|Manage custom commands or chat macros assigned to a specific item (per player)|
-|Player vs Player (``PvP``)|Let (or not) players fight with others|
+|[**Player vs Player (``PvP``)**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#pvp-api)|Let (or not) players fight with others|
 |Teleport Requests|Manage the different types of teleport requests between two players (or a list of players)|
-|Unlimited mode|Allow players to place unlimited blocks|
-|Vanish mode|Makes a player invisible to others|
+|[**Unlimited mode**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#unlimited-api)|Allow players to place unlimited blocks|
+|[**Vanish mode**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#vanish-api)|Makes a player invisible to others|
 |Warps|Manage custom global locations for the server|
 
 =
@@ -62,12 +62,12 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 * ``isAFK($player)`` Tells if a player is _Away From the Keyboard_.
   + Parameters: ``Player Object`` The player to work over.
 
-* ``setAFK($player, $state)`` Set the AFK status of a player.
+* ``setAFK($player, $state)`` Set the _AFK status_ of a player.
   + Parameters:
      - ``Player Object`` The player to work over.
-     - ``State (boolean)`` The state to set: _True_ will activate the AFK mode, _False_ will deactivate it.
+     - ``State (boolean)`` The state to set: _True_ will activate it, _False_ will deactivate it.
 
-* ``switchAFKMode($player)`` Automatically switch the AFK mode, activate it if isn't activated and vice versa.
+* ``switchAFKMode($player)`` Automatically switch the _AFK status_. Activate it if isn't activated and vice versa.
   + Parameters: ``Player Object`` The player to work over.
 
 =
@@ -93,6 +93,8 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 * ``returnPlayerToLastKnownPosition($player)`` Teleports the player back to the last known spot.
   + Parameters: ``Player Object`` The player to work over.
 
+=
+
 ### Entities API
 
 * ``nuke($player)`` Spawn a carpet of bomb around the specified player.
@@ -103,3 +105,75 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 
 * ``createTNT($pos)`` Spawn live TNT at the position specified.
   + Parameters: ``Position Object`` The position ot work over.
+
+=
+
+### God API
+
+* ``isGod($player)`` Tell if a player has its _God mode_ active
+  + Parameters: ``Player Object`` The player to work over.
+
+* ``setGodMode($player, $state)`` Set the _God mode_ of a player.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``State (boolean)`` The mode to set: _True_ will activate it, _False_ will deactivate it.
+
+* ``switchGodMode($player)`` Automatically switch the _God mode_. Activate it if isn't activated and vice versa.
+  + Parameters: ``Player Object`` The player to work over.
+
+=
+
+### Mute API
+
+* ``isMuted($player)`` Tell if a player is _Muted_ or not.
+  + Parameters: ``Player Object`` The player to work over.
+
+* ``setMuted($player $state)`` Set the _Mute_ state of a player.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``State (boolean)`` The state to set: _True_ will mute the player, _False_ will unmute.
+
+* ``switchMute($player)`` Automatically switch the _Mute_ state of a player. Activate it if isn't activated and vice versa.
+  + Parameters: ``Player Object`` The player to work over.
+
+=
+
+### PvP API
+
+* ``isPvPEnabled($player)`` Tell if a player has PvP enabled.
+  + Parameters: ``Player Object`` The player to work over.
+
+* ``setPvP($player, $state)`` Set the _PvP_ state of a player.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``State (boolean)`` The state to set: _True_ will enable PvP, _False_ will disable it.
+
+* ``switchPvP($player)`` Automatically switch the _Mute_ state of a player. Activate it if isn't activated and vice versa.
+  + Parameters: ``Player Object`` The player to work over.
+
+=
+
+### Unlimited API
+
+* ``isUnlimitedEnabled($player)`` Tell if the _Unlimited placing of Blocks_ is enabled.
+  + Parameters: ``Player Object`` The player to work over.
+
+* ``setUnlimited($player, $state)`` Set the state of the _Unlimited mode_.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``State (boolean)`` The state to set: _True_ will enable it, _False_ will disable it.
+
+* ``switchUnlimited($player)`` Automatically switch the _Unlimited mode_. Activate it if isn't activated and vice versa.
+  Parameters: ``Player Object`` The player to work over.
+
+=
+
+### Vanish API
+
+* ``isVanished($player)`` Tell if a player is vanished.
+  + Parameters: ``Player Object`` The player to work over.
+
+* ``setVanish($player, $state)`` Vanish or unvanish a player.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``State (boolean)`` The state to set: _True_ will vanish the player, _False_ will unvanish.
