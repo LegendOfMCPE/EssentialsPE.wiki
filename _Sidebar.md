@@ -8,13 +8,13 @@
   + [AFK mode](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#afk-api)
   + [Back](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#back-api)
   + [Entities](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#entities-api)
-  + God mode
+  + [God mode](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#god-api)
   + Homes
-  + Mute
+  + [Mute](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#mute-api)
   + Nicks
   + PowerTool
-  + Player vs Player (``PvP``)
+  + [Player vs Player (``PvP``)](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#pvp-api)
   + Teleport Requests
-  + Unlimited mode
-  + Vanish mode
+  + [Unlimited mode](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#unlimited-api)
+  + [Vanish mode](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#vanish-api)
   + Warps
