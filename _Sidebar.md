@@ -3,8 +3,8 @@
 * [Command List](https://github.com/LegendOfMCPE/EssentialsPE/wiki/Commands-List)
 * [Permission Node List](https://github.com/LegendOfMCPE/EssentialsPE/wiki/Permission-Nodes)
 * [API](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API)
-  + General
-  + Sessions
+  + [General](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#general-api)
+  + [Sessions](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#sessions-api)
   + AFK mode
   + Back
   + God mode
