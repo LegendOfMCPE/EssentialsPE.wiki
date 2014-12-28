@@ -16,6 +16,10 @@ Here you have a list of permission nodes, and how to use them!
 
 ``essentials.kickexempt``: Prevent the player from being kicked for **AFKing**.
 
+#### Antioch
+=
+``essentials.antioch``: Place live TNT at the spot you're looking at.
+
 #### Back
 =
 ``essentials.back``: Allow the player to return to the last spot before teleporting.
