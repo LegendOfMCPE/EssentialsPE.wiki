@@ -21,27 +21,27 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 |Vanish mode|Makes a player invisible to others|
 |Warps|Manage custom global locations for the server|
 
+=
+
+### General API
+
+* ``getPlayer($player)`` Let you search for a player by its name or nick.
+  + Paramerers: ``Player name (string)`` A string containing the name/nick of the player to search for.
+
+* ``colorMessage($message, $player = null)`` Replace color codes inside a message with a real colored message.
+  + Parameters:
+     - ``Message (string)`` The string to color.
+     - ``Player name (string) [OPTIONAL]`` The player to test the permission ``essentials.colorchat``.
 
 =
 
 ### Sessions API
 
-* ``sessionExists()`` Tells if a session exists for a specific player.
- + Parameters: ``Player`` The player to work over.
+* ``sessionExists($player)`` Tells if a session exists for a specific player.
+  + Parameters: ``Player Object`` The player to work over.
 
-* ``createSession()`` Creates a new session for a player using the configuration needed.
- + Parameters: ``Player`` The player to work over.
+* ``createSession($player)`` Creates a new session for a player using the configuration needed.
+  + Parameters: ``Player Object`` The player to work over.
 
-* ``removeSession()`` Removes an existing session of a player.
- + Parameters: ``Player`` The player to work over.
-
-* ``setSession()`` Modify a value from the session of a specific player.
- + Parameters:
-   - ``Player`` The player to work on.
-    - ``key`` The key to modify.
-    - ``value`` The new value of the key.
-
-* ``getSession()`` Get the actual value of a key, extracted from the session of a specific player.
- + Parameters:
-   - ``Player`` The player to work on.
-    - ``key`` The key to get.
+* ``removeSession($player)`` Removes an existing session of a player.
+  + Parameters: ``Player Object`` The player to work over.
