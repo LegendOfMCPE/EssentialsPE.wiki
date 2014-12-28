@@ -6,8 +6,8 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 
 |Section|Usage|
 |-------|-----|
-|[General](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#general-api)|Some functions that doesn't have a special category, but they're useful anyways|
-|[Sessions](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#sessions-api)|Manage player's session features like ``AFK``, ``God`` or ``Vanish`` modes|
+|**[General](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#general-api)**|Some functions that doesn't have a special category, but they're useful anyways|
+|**[Sessions](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#sessions-api)**|Manage player's session features like ``AFK``, ``God`` or ``Vanish`` modes|
 |AFK|Manage the different features of the ``Aways of The Keyboard`` status|
 |Back|Let a player go back to the last position before any teleport|
 |God mode|Makes a player invincible|
