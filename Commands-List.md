@@ -5,6 +5,7 @@
 |Command|Description|Usage|Aliases|
 |-------|-----------|-----|-------|
 |AFK|Toggle the _Away From the KeyBoard_ status|/afk [player]|away|
+|Antioch|Holy hand grenade!|/antioch|grenade, tnt|
 |Back|Return to the last point before teleporting|/back|return|
 |Break|Breaks the block you're looking at|/break|**Not Available**|
 |Broadcast|Broadcast a message to the server|/broadcast ~message~|bcast|
@@ -32,7 +33,7 @@
 |Seen|See the last time that a player was online|/seen ~player~|**Not available**|
 |SetSpawn|Change your server main spawn point|/setspawn|**Not available**|
 |Spawn|Teleport to the main server spawn|/spawn [player]|**Not Available**|
-|Sudo|Execute a command as another player|/sudo ~player~ ~command line~|**Not Available**|
+|Sudo|Execute a command as another player|/sudo ~player~ ~command line/c:~message~~|**Not Available**|
 |Suicide|Kills youself|/suicide|**Not Available**|
 |TempBan|Temporary bans a player|/tempban ~player~ ~time ...~ [reason ...]|**Not Available**|
 |Top|Teleport to the highest block above you|/top|**Not available**|
