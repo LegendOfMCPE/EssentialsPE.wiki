@@ -33,6 +33,14 @@ Here you have a cheat sheet of the different sections of the API, each one of th
      - ``Message (string)`` The string to color.
      - ``Player name (string) [OPTIONAL]`` The player to test the permission ``essentials.colorchat``.
 
+* ``isReparable($item)`` Tell if an item can be repaired.
+  + Parameters: ``Item Object`` The item to work over.
+
+* ``getNearPlayers(Player $player, $radius = null)`` Show the nears player to the target one.
+  + Parameters: 
+     - ``Player Object`` The player to work over.
+     - ``Radius (integer) [OPTIONAL]`` The radius to scan.
+
 =
 
 ### Sessions API
