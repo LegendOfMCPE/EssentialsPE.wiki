@@ -28,19 +28,36 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 
 * ``getPlayer($player)`` Let you search for a player by its name or nick.
   + Paramerers: ``Player name (string)`` A string containing the name/nick of the player to search for.
+  + Return:
+     - ``Boolean`` _False_ if the player isn't found.
+     - ``Player Object`` The player that was found.
 
 * ``colorMessage($message, $player = null)`` Replace color codes inside a message with a real colored message.
   + Parameters:
      - ``Message (string)`` The string to color.
      - ``Player name (string) [OPTIONAL]`` The player to test the permission ``essentials.colorchat``.
+  + Return:
+     - ``Boolean`` If the player (if specified) doesn't has permission to use colored messages.
+     - ``String`` The message with real color codes.
 
 * ``isReparable($item)`` Tell if an item can be repaired.
   + Parameters: ``Item Object`` The item to work over.
+  + Return: ``Boolean`` _True_ if the item specified is reparable, _False_ if not.
 
 * ``getNearPlayers(Player $player, $radius = null)`` Show the nears player to the target one.
   + Parameters: 
      - ``Player Object`` The player to work over.
      - ``Radius (integer) [OPTIONAL]`` The radius to scan.
+  + Return:
+     - ``Boolean`` _False_ if the radius specified isn't an _integer_.
+     - ``Array`` an array with all the players found... in Objects.
+
+* ``setPlayerTime($player, $time, $static = false)`` Sets the player time. (Dawn, day, noon, night, etc...)
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``Time (integet)`` The time to set (in ticks).
+     - ``Static (boolean) [OPTIONAL]`` If the time to set will be static or can flow.
+  + Return: ``Boolean`` _True_ if the packet was sent correctly, _False_ if one of the arguments isn't valid.
 
 =
 
@@ -48,12 +65,15 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 
 * ``sessionExists($player)`` Tells if a session exists for a specific player.
   + Parameters: ``Player Object`` The player to work over.
+  + Return: ``Boolean`` _True_ if the Session exists, _False_ if doesn't.
 
 * ``createSession($player)`` Creates a new session for a player using the configuration needed.
   + Parameters: ``Player Object`` The player to work over.
+  + Return: ``Void``.
 
 * ``removeSession($player)`` Removes an existing session of a player.
   + Parameters: ``Player Object`` The player to work over.
+  + Return: ``Void``
 
 =
 
@@ -61,14 +81,17 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 
 * ``isAFK($player)`` Tells if a player is _Away From the Keyboard_.
   + Parameters: ``Player Object`` The player to work over.
+  + Return: ``Boolean`` _True_ if it's AFK, _False_ if not.
 
 * ``setAFK($player, $state)`` Set the _AFK status_ of a player.
   + Parameters:
      - ``Player Object`` The player to work over.
      - ``State (boolean)`` The state to set: _True_ will activate it, _False_ will deactivate it.
+  + Return: ``Boolean`` _True_ if successfully set AFK to the player, _False_ if not.
 
 * ``switchAFKMode($player)`` Automatically switch the _AFK status_. Activate it if isn't activated and vice versa.
   + Parameters: ``Player Object`` The player to work over.
+  + Return: ``Void``.
 
 =
 
