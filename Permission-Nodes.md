@@ -212,6 +212,13 @@ Here you have a list of permission nodes, and how to use them!
 
 =
 
+### Player Time (``PTime``) 
+
+``essentials.ptime``: Change your current time in the world. 
+``essentials.ptime.other``: Change the time of another player. 
+
+=
+
 #### Player vs Player (``PvP``)
 
 ``essentials.pvp``: Toggle the ability to fight with other people.
