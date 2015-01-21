@@ -188,12 +188,15 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 
 * ``nuke($player)`` Spawn a carpet of bomb around the specified player.
   + Parameters: ``Player Object`` The player to work over.
+  + Return: ``Void``.
 
 * ``antioch($player)`` Spawn a live TNT at the spot that the specified player is looking at.
   + Parameters: ``Player Object`` The player to work over.
+  + Return: ``Void``.
 
 * ``createTNT($pos)`` Spawn live TNT at the position specified.
   + Parameters: ``Position Object`` The position ot work over.
+  + Return: ``Void``.
 
 =
 
@@ -201,14 +204,17 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 
 * ``isGod($player)`` Tell if a player has its _God mode_ active
   + Parameters: ``Player Object`` The player to work over.
+  + Return: ``Boolean`` _True_ if the player is in _God mode_, _False_ if not.
 
 * ``setGodMode($player, $state)`` Set the _God mode_ of a player.
   + Parameters:
      - ``Player Object`` The player to work over.
      - ``State (boolean)`` The mode to set: _True_ will activate it, _False_ will deactivate it.
+  + Return: ``Boolean`` _True_ if the mode was successfully updated, _False_ if not.
 
 * ``switchGodMode($player)`` Automatically switch the _God mode_. Activate it if isn't activated and vice versa.
   + Parameters: ``Player Object`` The player to work over.
+  + Return: `Void``.
 
 =
 
