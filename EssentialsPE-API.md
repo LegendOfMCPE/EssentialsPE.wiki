@@ -14,6 +14,7 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 |[**Entities**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#entities-api)|EssentialsPE's special management of entities|
 |[**God mode**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#god-api)|Makes a player invincible|
 |[**Homes**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#homes-api)|Manage custom private locations for a player|
+|[**Kits**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#kits-api)|Basic implementation of Kits in EssentialsPE|
 |[**Mute**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#mute-api)|Ban anyone from the chat|
 |Nicks|Manage custom display names for a player|
 |PowerTool|Manage custom commands or chat macros assigned to a specific item (per player)|
@@ -255,6 +256,26 @@ Here you have a cheat sheet of the different sections of the API, each one of th
   + Return:
      - ``Home List (array)`` An array with the homes list.
      - ``Home List (string)`` A string with the homes list.
+
+=
+
+### Kits API
+
+* ``kitExists($kit)`` Tell if a kit exists.
+  + Parameters: ``Kit (string)`` The kit to check.
+  + Return: ``Boolean`` _True_ if the kit exists, _False_ if not.
+
+* ``getKit($kit)`` Get kit's item list.
+  + Parameters: ``Kit (string)`` The kit to get.
+  + Return:
+     - ``Boolean`` _False_ if the it doesn't exists.
+     - ``Item List (array)`` The list of items.
+
+* ``kitList($inArray = false)`` Get a list of all the available kits.
+  + Parameters: ``InArray (boolean)`` Specify if you want to get the list as an _Array_ or a _String_.
+  + Return:
+     - ``Kit List (array)`` An array with the kit list.
+     - ``Kit List (string)`` A string with the kit list.
 
 =
 
