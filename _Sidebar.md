@@ -13,7 +13,7 @@
   + [Homes](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#homes-api)
   + [Kits](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#kits-api)
   + [Mute](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#mute-api)
-  + Nicks
+  + [Nicks](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#nicks-api)
   + PowerTool
   + [Player vs Player (``PvP``)](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#pvp-api)
   + Teleport Requests
