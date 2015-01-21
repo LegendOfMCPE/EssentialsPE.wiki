@@ -7,6 +7,7 @@
   + [Sessions](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#sessions-api)
   + [AFK mode](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#afk-api)
   + [Back](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#back-api)
+  + [Economy](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#economy-api)
   + [Entities](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#entities-api)
   + [God mode](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#god-api)
   + Homes
