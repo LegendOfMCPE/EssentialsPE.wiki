@@ -10,6 +10,7 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 |[**Sessions**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#sessions-api)|Manage player's session features like ``AFK``, ``God`` or ``Vanish`` modes|
 |[**AFK**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#afk-api)|Manage the different features of the ``Aways of The Keyboard`` status|
 |[**Back**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#back-api)|Let a player go back to the last position before any teleport|
+|[**Economy**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#economy-api)|EssentialsPE's basic economy functions|
 |[**Entities**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#entities-api)|EssentialsPE's special management of entities|
 |[**God mode**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#god-api)|Makes a player invincible|
 |Homes|Manage custom private locations for a player|
@@ -125,7 +126,7 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 
 =
 
-### Economy (_Coming Soon_)
+### Economy API
 
 * ``getDefaultBalance()`` Gets the default balance for new players.
   + Parameters: _Null_
