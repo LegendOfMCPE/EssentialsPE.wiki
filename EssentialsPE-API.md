@@ -55,7 +55,7 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 * ``setPlayerTime($player, $time, $static = false)`` Sets the player time. (Dawn, day, noon, night, etc...)
   + Parameters:
      - ``Player Object`` The player to work over.
-     - ``Time (integet)`` The time to set (in ticks).
+     - ``Time (integer)`` The time to set (in ticks).
      - ``Static (boolean) [OPTIONAL]`` If the time to set will be static or can flow.
   + Return: ``Boolean`` _True_ if the packet was sent correctly, _False_ if one of the arguments isn't valid.
 
