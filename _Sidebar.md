@@ -10,7 +10,7 @@
   + [Economy](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#economy-api)
   + [Entities](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#entities-api)
   + [God mode](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#god-api)
-  + Homes
+  + [Homes](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#homes-api)
   + [Mute](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#mute-api)
   + Nicks
   + PowerTool
