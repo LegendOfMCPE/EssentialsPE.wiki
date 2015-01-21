@@ -129,20 +129,36 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 ### Economy API
 
 * ``getDefaultBalance()`` Gets the default balance for new players.
-  + Parameters: _Null_
+  + Parameters: _Null_.
   + Return: ``Balance (integer)`` The default balance specified in the config file.
 
 * ``getMaxBalance()`` Gets the max balance that a player can own.
-  + Parameters: _Null_
+  + Parameters: _Null_.
   + Return: ``Balance (integer)`` The max balance specified in the config file.
 
 * ``getMinBalance()`` Gets the minimum balance that a player can own.
-  + Parameters: _Null_
+  + Parameters: _Null_.
   + Return: ``Balance (integer)`` The minium balance specified in the config file.
 
 * ``getCurrencySymbol()`` Return the currency symbol used for balances.
-  + Parameters: _Null_
+  + Parameters: _Null_.
   + Return: ``Symbol (string)`` The symbol to use for currency.
+
+* ``getPlayerBalance($player)`` Get the current balance of a player.
+  + Parameters: ``Player $player`` The player to work over.
+  + Return: ``Balance (integer)`` The player current balance.
+
+* ``setPlayerBalance($player, $balance)`` Modify a player's balance.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``Balance (integer)`` The new balance to set.
+  + Return: ``Void``.
+
+* ``addToPlayerBalance($player, $balance)`` Add a quantity to a player's balance (Support negative values too!)
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``Balance (integer)`` The balance to add to player's actual balance; if you want to subtract, just specify a negative value :wink: .
+  + Return ``Void``.
 
 =
 
