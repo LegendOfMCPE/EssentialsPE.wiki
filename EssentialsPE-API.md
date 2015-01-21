@@ -13,7 +13,7 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 |[**Economy**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#economy-api)|EssentialsPE's basic economy functions|
 |[**Entities**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#entities-api)|EssentialsPE's special management of entities|
 |[**God mode**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#god-api)|Makes a player invincible|
-|Homes|Manage custom private locations for a player|
+|[**Homes**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#homes-api)|Manage custom private locations for a player|
 |[**Mute**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#mute-api)|Ban anyone from the chat|
 |Nicks|Manage custom display names for a player|
 |PowerTool|Manage custom commands or chat macros assigned to a specific item (per player)|
@@ -215,6 +215,46 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 * ``switchGodMode($player)`` Automatically switch the _God mode_. Activate it if isn't activated and vice versa.
   + Parameters: ``Player Object`` The player to work over.
   + Return: `Void``.
+
+=
+
+### Homes API
+
+* ``homeExists($player, $home)`` Tell if a player has a home with that name.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``Home (string)`` The home name to check.
+  + Return: ``Boolean`` _True_ if the player has a home with that name, _False_ if not.
+
+* ``getHome($player, $home)`` Get a home's information.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``Home (string)`` The home to check.
+  + Return:
+     - ``Boolean`` _False_ if the home doesn't exists or if the home level doesn't exists.
+     - ``Array (Position Object, Yaw [integer], Pitch [integer])`` The home information.
+
+* ``setHome($player, $home, $pos, $yaw = 0, $pitch = 0)`` Creates a new home or updates an existing one with the specified information.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``Home (string)`` The home name.
+     - ``Position Object`` The XYZ coordinates and Level for the home.
+     - ``Yaw (integer) [Optional]`` The X-Axis direction to set.
+     - ``Pitch (integer) [Optional]`` The Y-Axis direction to set.
+
+* ``removeHome($player, $home)`` Removes a home.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``Home (string)`` The home to remove.
+  + Return: ``Boolean`` _True_ if the home successfully was removed, _False_ if the home doesn't exists or wan't removed.
+
+* ``homeList($player, $inArray = false)`` Get a list of homes that a player has.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``InArray (boolean)`` Specify if you want the list as an _Array_ or a _String_.
+  + Return:
+     - ``Home List (array)`` An array with the homes list.
+     - ``Home List (string)`` A string with the homes list.
 
 =
 
