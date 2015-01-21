@@ -125,6 +125,26 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 
 =
 
+### Economy (_Coming Soon_)
+
+* ``getDefaultBalance()`` Gets the default balance for new players.
+  + Parameters: _Null_
+  + Return: ``Balance (integer)`` The default balance specified in the config file.
+
+* ``getMaxBalance()`` Gets the max balance that a player can own.
+  + Parameters: _Null_
+  + Return: ``Balance (integer)`` The max balance specified in the config file.
+
+* ``getMinBalance()`` Gets the minimum balance that a player can own.
+  + Parameters: _Null_
+  + Return: ``Balance (integer)`` The minium balance specified in the config file.
+
+* ``getCurrencySymbol()`` Return the currency symbol used for balances.
+  + Parameters: _Null_
+  + Return: ``Symbol (string)`` The symbol to use for currency.
+
+=
+
 ### Entities API
 
 * ``nuke($player)`` Spawn a carpet of bomb around the specified player.
