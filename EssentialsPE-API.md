@@ -16,7 +16,7 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 |[**Homes**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#homes-api)|Manage custom private locations for a player|
 |[**Kits**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#kits-api)|Basic implementation of Kits in EssentialsPE|
 |[**Mute**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#mute-api)|Ban anyone from the chat|
-|Nicks|Manage custom display names for a player|
+|[**Nicks**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#nicks-api)|Manage custom display names for a player|
 |PowerTool|Manage custom commands or chat macros assigned to a specific item (per player)|
 |[**Player vs Player (``PvP``)**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#pvp-api)|Let (or not) players fight with others|
 |Teleport Requests|Manage the different types of teleport requests between two players (or a list of players)|
@@ -291,6 +291,27 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 
 * ``switchMute($player)`` Automatically switch the _Mute_ state of a player. Activate it if isn't activated and vice versa.
   + Parameters: ``Player Object`` The player to work over.
+
+=
+
+### Nicks API
+
+* ``setNick($player, $nick, $save = true)`` Set's the DisplayName (aka _Nick_) for a player.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``Nick (string)`` The nick to set.
+     - ``Save (boolean) [Optional]`` Saves the nick, or not.
+  + Return: ``Boolean`` _True_ if the nick was successfully changed, _False_ if not.
+
+* ``removeNick($Player, $save = true)`` Removes the DisplayeName (aka _Nick_) of a player.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``Save (boolean) [Optional]`` Saves the new nick (in this case, it's removed).
+  + Return: ``Boolean`` _True_ if the nick was successfully removed, _False_ if not.
+
+* ``getNick($player)`` Get the nick of a player.
+  + Parameters: ``Player Object`` The player to work over.
+  + Return: ``Nick/Name (string)`` The player nick (if available, if not, it will return the player name).
 
 =
 
