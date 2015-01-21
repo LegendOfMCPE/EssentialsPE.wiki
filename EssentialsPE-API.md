@@ -59,6 +59,13 @@ Here you have a cheat sheet of the different sections of the API, each one of th
      - ``Static (boolean) [OPTIONAL]`` If the time to set will be static or can flow.
   + Return: ``Boolean`` _True_ if the packet was sent correctly, _False_ if one of the arguments isn't valid.
 
+* ``getItem($item_name)`` Gets an item by name, and supports Metadata too!
+  + Parameters:
+     - ``Item Name (string)`` The item name to look for. You can also add metadata for this parameter, the function separates the Item ID/Name and the Metadata with a ':', for example, if I want to get a _Granite_ block, I should assign the _item name_ parameter has: '_1:1_' or '_stone:1_'
+  + Return:
+     - ``Item Object``/``Block Item Object`` if the item was found.
+     - ``Boolean`` _False_ if the Item was not found.
+
 =
 
 ### Sessions API
