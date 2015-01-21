@@ -160,6 +160,28 @@ Here you have a cheat sheet of the different sections of the API, each one of th
      - ``Balance (integer)`` The balance to add to player's actual balance; if you want to subtract, just specify a negative value :wink: .
   + Return ``Void``.
 
+* ``getItemWorth($itemId)`` Get the worth of an item.
+  + Parameters: ``ItemId (integer)`` The Item ID to work over.
+  + Return:
+     - ``Boolean`` _False_ if the worth is not available.
+     - ``Worth (integer)`` The item worth if found.
+
+* ``setItemWorth($itemId, $worth)`` Modify an Item's worth.
+  + Parameters:
+     - ``ItemId (integer)`` The Item ID to work over.
+     - ``Worth (integer)`` The worth to set.
+  + Return ``Void``.
+
+* ``sellPlayerItem($player, $item, $amount = null)`` Takes an item from a player's inventory, sell it and add the corresponding worth to the player.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``Item Object`` The item to take.
+     - ``Amount [Optional]`` The amount of items to take.
+  + Return:
+     - ``Boolean`` _False_ If the player doesn't have the item, or the amount specified.
+     - ``Worth (integer)`` The worth obtained from the item.
+     - ``Array (Amount [integer], Worth [integer])`` The amount of items sold and the worth obtained.
+
 =
 
 ### Entities API
