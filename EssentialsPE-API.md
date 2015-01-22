@@ -22,7 +22,7 @@ Here you have a cheat sheet of the different sections of the API, each one of th
 |Teleport Requests|Manage the different types of teleport requests between two players (or a list of players)|
 |[**Unlimited mode**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#unlimited-api)|Allow players to place unlimited blocks|
 |[**Vanish mode**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#vanish-api)|Makes a player invisible to others|
-|Warps|Manage custom global locations for the server|
+|[**Warps**](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#warps-api)|Manage custom global locations for the server|
 
 =
 
@@ -357,3 +357,35 @@ Here you have a cheat sheet of the different sections of the API, each one of th
   + Parameters:
      - ``Player Object`` The player to work over.
      - ``State (boolean)`` The state to set: _True_ will vanish the player, _False_ will unvanish.
+
+=
+
+### Warps API
+
+* ``warpExists($warp)`` Tell if a warp exists.
+  + Parameters: ``Warp (string)`` The warp to search for.
+  + Return: ``Boolean`` _True_ if the warp exists, _False_ if not.
+
+* ``getWarp($warp)`` Get a warp information, if exists.
+  + Parameters: ``Warp (string)`` The warp to search for.
+  + Return:
+     - ``Boolean``: _False_ if the warp does't exists.
+     - ``Array (Position Object, Yaw [integer], Pitch [integer])`` The warp information.
+
+* ``setWarp($warp, $pos, $yaw = 0, $pitch = 0)`` Creates or updates a warp.
+  + Parameters:
+     - ``Warp (string)`` The warp to create or update.
+     - ``Position Object`` The desired position for the warp.
+     - ``Yaw (integer) [OPTIONAL]`` The X-Axis direction to set.
+     - ``Pitch (integer) [OPTIONAL]`` The Y-Axis direction to set.
+  + Return: ``Boolean`` _True_ if the warp was successfully created or updated, _False_ if not.
+
+* ``removeWarp($warp)`` Removes a warp from the server.
+  + Parameters: ``Warp (string)`` The warp to remove.
+  + Return: ``Boolean`` _True_ if the warp was successfully removed, _False_ if not or the warp doesn't exists.
+
+* ``warpList($inArray = false)`` Get a list of all the available warps in the server.
+  + Parameters: ``InArray (boolean) [OPTIONAL]`` Specify if yo want to get the list as an array or a string.
+  + Return:
+     - ``Warp List (array)`` An array with the warp list.
+     - ``Warp List (string)`` A string with the warp list.
