@@ -18,7 +18,7 @@ Here you have a list of permission nodes, and how to use them!
 
 ``essentials.afk.other``: Allow to set the _AFK_ mode on another player.
 
-``essentials.kickexempt``: Prevent the player from being kicked for **AFKing**. 
+``essentials.afk.kickexempt``: Prevent the player from being kicked for **AFKing**. 
 
 ``essentials.afk.preventauto``: Removes AutoAFK.
 
