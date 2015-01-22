@@ -20,8 +20,7 @@ Here you have a list of permission nodes, and how to use them!
 
 ``essentials.kickexempt``: Prevent the player from being kicked for **AFKing**. 
 
-``essentials.afk.preventauto``: Removes AutoAFK 
-=
+``essentials.afk.preventauto``: Removes AutoAFK.
 
 #### Antioch
 
