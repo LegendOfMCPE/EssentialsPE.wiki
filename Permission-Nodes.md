@@ -52,6 +52,11 @@ Here you have a list of permission nodes, and how to use them!
 
 =
 
+#### Burn
+``essentials.burn``: Sets a player on fire!
+
+=
+
 #### Clear Inventory
 
 ``essentials.clearinventory``: Clear the whole inventory of the issuer.
