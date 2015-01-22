@@ -19,4 +19,4 @@
   + Teleport Requests
   + [Unlimited mode](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#unlimited-api)
   + [Vanish mode](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#vanish-api)
-  + Warps
+  + [Warps](https://github.com/LegendOfMCPE/EssentialsPE/wiki/EssentialsPE-API#warps-api)
