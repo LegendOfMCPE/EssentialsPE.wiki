@@ -92,14 +92,17 @@ Here you have a cheat sheet of the different sections of the API, each one of th
   + Parameters: ``Player Object`` The player to work over.
   + Return: ``Boolean`` _True_ if it's AFK, _False_ if not.
 
-* ``setAFK($player, $state)`` Set the _AFK status_ of a player.
+* ``setAFK($player, $state, $broadcast = true)`` Set the _AFK status_ of a player.
   + Parameters:
      - ``Player Object`` The player to work over.
      - ``State (boolean)`` The state to set: _True_ will activate it, _False_ will deactivate it.
+     - ``Broadcast (boolean) [OPTIONAL]`` Allow to broadcast (or not) the  status change.
   + Return: ``Boolean`` _True_ if successfully set AFK to the player, _False_ if not.
 
-* ``switchAFKMode($player)`` Automatically switch the _AFK status_. Activate it if isn't activated and vice versa.
-  + Parameters: ``Player Object`` The player to work over.
+* ``switchAFKMode($player, $broadcast = true)`` Automatically switch the _AFK status_. Activate it if isn't activated and vice versa.
+  + Parameters:
+     - ``Player Object`` The player to work over.
+     - ``Broadcast (boolean) [OPTIONAL]`` Allow to broadcast (or not) the  status change.
   + Return: ``Void``.
 
 =
@@ -177,7 +180,7 @@ Here you have a cheat sheet of the different sections of the API, each one of th
   + Parameters:
      - ``Player Object`` The player to work over.
      - ``Item Object`` The item to take.
-     - ``Amount [Optional]`` The amount of items to take.
+     - ``Amount [OPTIONAL]`` The amount of items to take.
   + Return:
      - ``Boolean`` _False_ If the player doesn't have the item, or the amount specified.
      - ``Worth (integer)`` The worth obtained from the item.
@@ -240,8 +243,8 @@ Here you have a cheat sheet of the different sections of the API, each one of th
      - ``Player Object`` The player to work over.
      - ``Home (string)`` The home name.
      - ``Position Object`` The XYZ coordinates and Level for the home.
-     - ``Yaw (integer) [Optional]`` The X-Axis direction to set.
-     - ``Pitch (integer) [Optional]`` The Y-Axis direction to set.
+     - ``Yaw (integer) [OPTIONAL]`` The X-Axis direction to set.
+     - ``Pitch (integer) [OPTIONAL]`` The Y-Axis direction to set.
 
 * ``removeHome($player, $home)`` Removes a home.
   + Parameters:
@@ -300,13 +303,13 @@ Here you have a cheat sheet of the different sections of the API, each one of th
   + Parameters:
      - ``Player Object`` The player to work over.
      - ``Nick (string)`` The nick to set.
-     - ``Save (boolean) [Optional]`` Saves the nick, or not.
+     - ``Save (boolean) [OPTIONAL]`` Saves the nick, or not.
   + Return: ``Boolean`` _True_ if the nick was successfully changed, _False_ if not.
 
 * ``removeNick($Player, $save = true)`` Removes the DisplayeName (aka _Nick_) of a player.
   + Parameters:
      - ``Player Object`` The player to work over.
-     - ``Save (boolean) [Optional]`` Saves the new nick (in this case, it's removed).
+     - ``Save (boolean) [OPTIONAL]`` Saves the new nick (in this case, it's removed).
   + Return: ``Boolean`` _True_ if the nick was successfully removed, _False_ if not.
 
 * ``getNick($player)`` Get the nick of a player.
