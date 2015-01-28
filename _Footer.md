@@ -1,1 +1,1 @@
-Copyright &copy; LegendOfMCPE 2014
+Copyright &copy; LegendOfMCPE 2015
