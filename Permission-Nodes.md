@@ -322,6 +322,7 @@ Here you have a list of permission nodes, and how to use them!
 #### Sudo
 
 ``essentials.sudo``: Execute a command as another player.
+
 ``essentials.sudo.exempt``: Prevents a player from being sudo'ed.
 
 =
