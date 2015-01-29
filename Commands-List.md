@@ -35,7 +35,7 @@
 |Spawn|Teleport to the main server spawn|/spawn [player]|**Not Available**|
 |Sudo|Execute a command as another player|/sudo ~player~ ~command line/c:~message~~|**Not Available**|
 |Suicide|Kills youself|/suicide|**Not Available**|
-|TempBan|Temporary bans a player|/tempban ~player~ ~time ...~ [reason ...]|**Not Available**|
+|TempBan|Temporary bans a player|/tempban ~player~ ~time(y,mo,w,d,h,m,s) ...~ [reason ...]|**Not Available**|
 |Top|Teleport to the highest block above you|/top|**Not available**|
 |Unlimited|Allow unlimited placing of blocks|/unlimited [player]|ul, unl|
 |Vanish|Hide from other players|/vanish [player]|/v|
