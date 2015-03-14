@@ -277,6 +277,8 @@ Here you have a list of permission nodes, and how to use them!
 
   ``essentials.sign.break.teleport``: Remove a _[Teleport]_ sign.
 
+  ``essentials.sign.break.warp``: Remove a _[Warp]_ sign.
+
 * Create:
 
   ``essentials.sign.create``: Create any _Special Sign_.
@@ -293,6 +295,8 @@ Here you have a list of permission nodes, and how to use them!
 
   ``essentials.sign.create.teleport``: Create a _[Teleport]_ sign.
 
+  ``essentials.sign.create.warp``: Create a _[Warp]_ sign.
+
 * Use
 
   ``essentials.sign.use``: Use any _Special Sign_.
@@ -308,6 +312,8 @@ Here you have a list of permission nodes, and how to use them!
   ``essentials.sign.use.time``: Use a _[Time]_ sign.
 
   ``essentials.sign.use.teleport``: Use a _[Teleport]_ sign.
+
+  ``essentials.sign.use.warp``: Use a _[Warp]_ sign.
 
 =
 
