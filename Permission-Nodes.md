@@ -95,11 +95,23 @@ Here you have a list of permission nodes, and how to use them!
 
 =
 
+#### Fly
+
+``essentials.fly``: Allows you to fly in Survival or Adventure mode.
+
+=
+
 #### GetPos
 
 ``essentials.getpos``: Let you see your current position in the world.
 
 ``essentials.getpos.other``: See the position of another player an the world it is on.
+
+=
+
+#### Gamemode
+
+``essentials.gamemode``: Allows you to change gamemodes with ease.
 
 =
 
