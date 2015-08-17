@@ -1,6 +1,6 @@
-Now, PockeTMine-MP 1.4 let us to manage plugin features using **Permission Nodes**, and ``EssentialsPE`` as special permission nodes for each function.
+Now, PocketMine-MP 1.4 lets us manage plugin features using **Permission Nodes**, and ``EssentialsPE`` has special permission nodes for each function.
 
-Here you have a list of permission nodes, and how to use them!
+Here us a list of permission nodes, and how to use them!
 
 =
 
@@ -32,7 +32,7 @@ Here you have a list of permission nodes, and how to use them!
 
 #### Back
 
-``essentials.back``: Allow the player to return to the last spot before teleporting.
+``essentials.back``: Allow the player to return to their last spot before teleporting.
 
 ``essentials.back.ondeath``: Allow the player to return the place where it death.
 
@@ -40,15 +40,15 @@ Here you have a list of permission nodes, and how to use them!
 
 #### Break
 
-``essentials.break``: Allow to break the block you're looking at.
+``essentials.break``: Allow player to break the block you're looking at.
 
-``essentials.break.bedrock``: Allow to break _Bedrock_ blocks.
+``essentials.break.bedrock``: Allow player to break _Bedrock_ blocks.
 
 =
 
 #### Broadcast
 
-``essentials.broadcast``: Allow to broadcast a message to all the server with the tag **[Broadcast]**
+``essentials.broadcast``: Allow player to broadcast a message to all the server with the tag **[Broadcast]**
 
 =
 
@@ -59,15 +59,15 @@ Here you have a list of permission nodes, and how to use them!
 
 #### Clear Inventory
 
-``essentials.clearinventory``: Clear the whole inventory of the issuer.
+``essentials.clearinventory``: Clear the whole of your inventory.
 
-``essentials.clearinventory.other``: Clear others' inventory.
+``essentials.clearinventory.other``: Clear other people's inventory.
 
 =
 
 #### Compass
 
-``essentials.compass``: Allow to see your bearing direction.
+``essentials.compass``: Allow player to see your bearing direction.
 
 =
 
@@ -83,7 +83,7 @@ Here you have a list of permission nodes, and how to use them!
 
 ``essentials.essentials.reload``: Reload EssentialsPE's _config file_.
 
-***Coming Soon!)*** ``essentials.essentials.update``: Allow to update EssentialsPE to its latest version, if available.
+***Coming Soon!)*** ``essentials.essentials.update``: Allow admin to update EssentialsPE to its latest version, if available.
 
 =
 
@@ -169,7 +169,7 @@ Here you have a list of permission nodes, and how to use them!
 
 #### KickAll
 
-``essentials.kickall``: Allow to kick everybody from the server (Except the issuer) using the command _/kickall_.
+``essentials.kickall``: Ability to kick everybody from the server (Except the issuer) using the command _/kickall_.
 
 =
 
@@ -185,7 +185,7 @@ Here you have a list of permission nodes, and how to use them!
 
 ``essentials.more``: Get a stack of the item you hold.
 
-``essentials.oversizedstacks``: Allow to get oversized stacks of items.
+``essentials.oversizedstacks``: Ability to get oversized stacks of items.
 
 =
 
@@ -207,17 +207,17 @@ Here you have a list of permission nodes, and how to use them!
 
 #### Nicks
 
-``essentials.nick``: Change your in-game nick!
+``essentials.nick``: Change your in-game nickname!
 
-``essentials.nick.other``: Change others' nicks.
+``essentials.nick.other``: Change others' nicknames.
 
 =
 
 #### Nuke
 
-``essentials.nuke``: Spawn a thin carpet of bomb.
+``essentials.nuke``: Spawn a carpet bomb above you.
 
-``essentials.nuke.other``: Spawn a carpet of bomb for another player.
+``essentials.nuke.other``: Spawn a carpet bomb above another player.
 
 =
 
@@ -365,7 +365,7 @@ Here you have a list of permission nodes, and how to use them!
 
 #### TempBan
 
-``essentials.tempban``: Temporary bans a player.
+``essentials.tempban``: Temporarily bans a player.
 
 =
 
@@ -377,9 +377,9 @@ Here you have a list of permission nodes, and how to use them!
 
 #### Trees
 
-***(Coming Soon!)*** ``essentials.bigtree``: Allow to place a big tree where you're looking at.
+***(Coming Soon!)*** ``essentials.bigtree``: Ability to place a big tree where you're looking at.
 
-***(Coming Soon!)*** ``essentials.tree``: Allow to place a _normal_ tree where you're looking at.
+***(Coming Soon!)*** ``essentials.tree``: Ability to place a _normal_ tree where you're looking at.
 
 =
 
@@ -417,4 +417,4 @@ Here you have a list of permission nodes, and how to use them!
 
 #### World
 
-``essentials.world``: Teleport to another world, if exists.
+``essentials.world``: Teleport to another world, if it exists.
