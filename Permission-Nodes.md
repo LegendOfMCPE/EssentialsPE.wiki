@@ -1,420 +1,545 @@
-Now, PocketMine-MP 1.4 lets us manage plugin features using **Permission Nodes**, and ``EssentialsPE`` has special permission nodes for each function.
+Since EssentialsPE contains much features, we need to have a way to restrict the access of certain features 
+    to specific players (Guests, Moderators or Administrators).
 
-Here us a list of permission nodes, and how to use them!
-
-=
-
-#### General
-
-``essentials.ban.exempt``: Prevent the player from being banned, or unban him while joining the server.
-
-``essentials.colorchat``: Allow the usage of color codes inside messages or while running commands.
+You can configure the following permission nodes with any `Permission Manager Plugin`
 
 =
 
-#### AFK mode
-
-``essentials.afk``: Allow the player to toggle the _Away From the Keyboard_ status.
-
-``essentials.afk.other``: Allow to set the _AFK_ mode on another player.
-
-``essentials.afk.kickexempt``: Prevent the player from being kicked for **AFKing**. 
-
-``essentials.afk.preventauto``: Removes AutoAFK.
-
-=
-
-#### Antioch
-
-``essentials.antioch``: Place live TNT at the spot you're looking at.
-
-=
-
-#### Back
-
-``essentials.back``: Allow the player to return to their last spot before teleporting.
-
-``essentials.back.ondeath``: Allow the player to return the place where it death.
-
-=
-
-#### Break
-
-``essentials.break``: Allow player to break the block you're looking at.
-
-``essentials.break.bedrock``: Allow player to break _Bedrock_ blocks.
-
-=
-
-#### Broadcast
-
-``essentials.broadcast``: Allow player to broadcast a message to all the server with the tag **[Broadcast]**
-
-=
-
-#### Burn
-``essentials.burn``: Sets a player on fire!
-
-=
-
-#### Clear Inventory
-
-``essentials.clearinventory``: Clear the whole of your inventory.
-
-``essentials.clearinventory.other``: Clear other people's inventory.
-
-=
-
-#### Compass
-
-``essentials.compass``: Allow player to see your bearing direction.
-
-=
-
-#### Depth
-
-``essentials.depth``: Get your current height related to the sea-level.
-
-=
-
-#### Essentials
-
-``essentials.essentials``: See the current version of EssentialsPE.
-
-``essentials.essentials.reload``: Reload EssentialsPE's _config file_.
-
-***Coming Soon!)*** ``essentials.essentials.update``: Allow admin to update EssentialsPE to its latest version, if available.
-
-=
-
-#### Extinguish
-
-``essentials.extinguish``: Extinguish a player that is set on fire.
-
-``essentials.extinguish.other``: Extinguish another player.
-
-=
-
-#### Fly
-
-``essentials.fly``: Allows you to fly in Survival or Adventure mode.
-
-=
-
-#### GetPos
-
-``essentials.getpos``: Let you see your current position in the world.
-
-``essentials.getpos.other``: See the position of another player an the world it is on.
-
-=
-
-#### Gamemode
-
-``essentials.gamemode``: Allows you to change gamemodes with ease.
-
-=
-
-#### God mode
-
-``essentials.god``: Let you toggle the _God mode_.
-
-``essentials.god.other``: Toggle the _God mode_ of another player.
-
-``essentials.god.pvp``: Allow a _God player_ to attack other players.
-
-=
-
-#### Heal
-
-``essentials.heal``: Heal yourself!
-
-``essentials.heal.other``: Heal another player.
-
-=
-
-#### Homes
-
-``essentials.delhome``: Removes an existing home.
-
-``essentials.home``: Teleport to an existing home.
-
-``essentials.sethome``: Creates or updates the position of a home.
-
-=
-
-#### Item
-
-``essentials.item``: Gives yourself an item.
-
-``essentials.itemspawn``: Let you spawn any item using the _/item_ command.
-
-``essentials.itemspawn.item-all``: Let you spawn any item.
-
-``essentials.itemspawn.[item ID]``: Let you spawn the item of the corresponding ID.
-
-=
-
-#### ItemDB
-
-``essentials.itemdb``: Let you see the information attached to the current holding item.
-
-=
-
-#### Jump
-
-``essentials.jump``: Teleport to the spot you're looking at.
-
-=
-
-#### KickAll
-
-``essentials.kickall``: Ability to kick everybody from the server (Except the issuer) using the command _/kickall_.
-
-=
-
-#### Kill
-
-``essentials.kill``: Kill other people using the command _/kill_.
-
-``essentials.suicide``: Suicide using the _/suicide_ command.
-
-=
-
-#### More
-
-``essentials.more``: Get a stack of the item you hold.
-
-``essentials.oversizedstacks``: Ability to get oversized stacks of items.
-
-=
-
-#### Mute
-
-``essentials.mute``: Allow a player to mute other people.
-
-``essentials.mute.exempt``: Prevent the player from being muted.
-
-=
-
-#### Near
-
-``essentials.near``: Let you see who is near.
-
-``essentials.near.other``: See who is near to another player.
-
-=
-
-#### Nicks
-
-``essentials.nick``: Change your in-game nickname!
-
-``essentials.nick.other``: Change others' nicknames.
-
-=
-
-#### Nuke
-
-``essentials.nuke``: Spawn a carpet bomb above you.
-
-``essentials.nuke.other``: Spawn a carpet bomb above another player.
-
-=
-
-#### PowerTool
-
-``essentials.powertool``: Assign commands and chat macros to an item, or disable them.
-
-``essentials.powertool.append``: Let you add multiple commands to an item.
-
-``essentials.powertooltoggle``: Clean the item of commands and chat macros.
-
-=
-
-### Player Time (``PTime``) 
-
-``essentials.ptime``: Change your current time in the world.
- 
-``essentials.ptime.other``: Change the time of another player. 
-
-=
-
-#### Player vs Player (``PvP``)
-
-``essentials.pvp``: Toggle the ability to fight with other people.
-
-=
-
-#### RealName
-
-``essentials.realname``: See the real name of a player.
-
-=
-
-#### Repair
-
-``essentials.repair``: Repair the item you're holding.
-
-``essentials.repair.all``: Repair all the items in your inventory.
-
-``essentials.repair.armor``: Even repair the armor you wear!
-
-=
-
-#### Seen
-
-``essentials.seen``: Check the last time a player was online.
-
-=
-
-#### Signs
-
-``essentials.sign``: Manage EssentialsPE's _Special Signs_.
-
-``essentials.sign.color``: Add color to your signs!
-
-* Break:
-
-  ``essentials.sign.break``: Remove any special sign.
-
-  ``essentials.sign.break.free``: Remove a _[Free]_ sign.
-
-  ``essentials.sign.break.gamemode``: Remove a _[Gamemode]_ sign.
-
-  ``essentials.sign.break.heal``: Remove a _[Heal]_ sign.
-
-  ``essentials.sign.break.repair``: Remove a _[Repair]_ sign.
-
-  ``essentials.sign.break.time``: Remove a _[Time]_ sign.
-
-  ``essentials.sign.break.teleport``: Remove a _[Teleport]_ sign.
-
-  ``essentials.sign.break.warp``: Remove a _[Warp]_ sign.
-
-* Create:
-
-  ``essentials.sign.create``: Create any _Special Sign_.
-
-  ``essentials.sign.create.free``: Create a _[Free]_ sign.
-
-  ``essentials.sign.create.gamemode``: Create a _[Gamemode]_ sign.
-
-  ``essentials.sign.create.heal``: Create a _[Heal]_ sign.
-
-  ``essentials.sign.create.repair``: Create a _[Repair]_ sign.
-
-  ``essentials.sign.create.time``: Create a _[Time]_ sign.
-
-  ``essentials.sign.create.teleport``: Create a _[Teleport]_ sign.
-
-  ``essentials.sign.create.warp``: Create a _[Warp]_ sign.
-
-* Use
-
-  ``essentials.sign.use``: Use any _Special Sign_.
-
-  ``essentials.sign.use.free``: Use a _[Free]_ sign.
-
-  ``essentials.sign.use.gamemode``: Use a _[Gamemode]_ sign.
-
-  ``essentials.sign.use.heal``: Use a _[Heal]_ sign.
-
-  ``essentials.sign.use.repair``: Use a _[Repair]_ sign.
-
-  ``essentials.sign.use.time``: Use a _[Time]_ sign.
-
-  ``essentials.sign.use.teleport``: Use a _[Teleport]_ sign.
-
-  ``essentials.sign.use.warp``: Use a _[Warp]_ sign.
-
-=
-
-#### Spawn
-
-``essentials.setspawn``: Change the server main spawn point.
-
-``essentials.spawn``: Teleport back to the server main spawn point.
-
-=
-
-#### Sudo
-
-``essentials.sudo``: Execute a command as another player.
-
-``essentials.sudo.exempt``: Prevents a player from being sudo'ed.
-
-=
-
-#### Teleport
-
-``essentials.tpall``: Teleport everybody to you.
-
-``essentials.tphere``: Teleport another player to you.
-
-* Requests
-
-  ``essentials.tpa``: Makes a teleport request. _(Teleport to another player)_
-
-  ``essentials.tpahere``: Makes a teleport request. _(Teleport another player to you)_
-
-  ``essentials.tpaccept``: Accept a teleport request.
-
-  ``essentials.tpdeny``: Deny a teleport request.
-
-=
-
-#### TempBan
-
-``essentials.tempban``: Temporarily bans a player.
-
-=
-
-#### Top
-
-``essentials.top``: Teleport to the highest spot at your position.
-
-=
-
-#### Trees
-
-***(Coming Soon!)*** ``essentials.bigtree``: Ability to place a big tree where you're looking at.
-
-***(Coming Soon!)*** ``essentials.tree``: Ability to place a _normal_ tree where you're looking at.
-
-=
-
-#### Unlimited mode
-
-``essentials.unlimited``: Enable the _Unlimited placing of Blocks_ mode.
-
-``essentials.unlimited.other``: Enable the _Unlimited mode_ for other players.
-
-=
-
-#### Vanish mode
-
-``essentials.vanish``: Hide yourself from other players!
-
-``essentials.vanish.other``: Hide another player.
-
-``essentials.vanish.pvp``: Allow vanished players to attack other players.
-
-=
-
-#### Warps
-
-``essentials.delwarp``: Removes a warp.
-
-``essentials.setwarp``: Create or update the position of a warp.
-
-``essentials.warp``: Access to the _/warp_ command.
-
-``essentials.warps.*``: Access to any warp.
-
-``essentials.warps.[warp name]``: Access to the specified warp.
-
-=
-
-#### World
-
-``essentials.world``: Teleport to another world, if it exists.
+* `essentials.ban`:
+  * Default: false
+  * Description: Ban utilities nodes
+  * Children Nodes:
+    * `essentials.ban.exempt`:
+      * Default: op
+      * Description: Prevent the player from being banned
+* `essentials.colorchat`:
+  * Default: op
+  * Description: Allow to chat using colors!
+* `essentials.afk`:
+  * Default: false
+  * Description: Toggle the AFK status
+  * Children Nodes:
+    * `essentials.afk.use`:
+      * Default: true
+      * Description: Change self AFK status
+    * `essentials.afk.other`:
+      * Default: op
+      * Description: Change other's AFK status
+    * `essentials.afk.preventauto`:
+      * Default: op
+      * Description: Players with this permission will NOT be put into AFK after a period of inaction
+    * `essentials.afk.kickexempt`:
+      * Default: op
+      * Description: Exempt the user from being auto kicked for AFK
+* `essentials.antioch`:
+  * Default: op
+  * Description: Place live TNT at the spot you're looking at
+* `essentials.back`:
+  * Default: false
+  * Description: Return to your previous spot before teleporting
+  * Children Nodes:
+    * `essentials.back.use`:
+      * Default: op
+      * Description: Return to your previous spot before teleporting
+    * `essentials.back.ondeath`:
+      * Default: op
+      * Description: Return to the place where you die
+* `essentials.balance`:
+  * Default: false
+  * Description: Allow players to see their balance
+  * Children Nodes:
+    * `essentials.balance.use`:
+      * Default: true
+      * Description: See your current balance
+    * `essentials.balance.other`:
+      * Default: op
+      * Description: Let players to see other's balance
+* `essentials.bigtree`:
+  * Default: op
+  * Description: Spawns a big tree
+* `essentials.break`:
+  * Default: false
+  * Description: Breaks the block you're looking at
+  * Children Nodes:
+    * `essentials.break.use`:
+      * Default: op
+      * Description: Breaks the block you're looking at
+    * `essentials.break.bedrock`:
+      * Default: op
+      * Description: Allow to break Bedrock
+* `essentials.broadcast`:
+  * Default: op
+  * Description: Broadcast a message
+* `essentials.burn`:
+  * Default: op
+  * Description: Set a player on fire
+* `essentials.clearinventory`:
+  * Default: false
+  * Description: Clear a player inventory
+  * Children Nodes:
+    * `essentials.clearinventory.use`:
+      * Default: op
+      * Description: Clear self inventory
+    * `essentials.clearinventory.other`:
+      * Default: op
+      * Description: Clear other's inventory
+* `essentials.compass`:
+  * Default: true
+  * Description: Display your current bearing direction
+* `essentials.condense`:
+  * Default: true
+  * Description: Compact items into blocks in your inventory!
+* `essentials.delhome`:
+  * Default: true
+  * Description: Remove one of your homes
+* `essentials.delwarp`:
+  * Default: op
+  * Description: Remove a warp
+* `essentials.depth`:
+  * Default: true
+  * Description: Get your current height related to sea-level
+* `essentials.eco`:
+  * Default: false
+  * Description: Access to the /eco command
+  * Children Nodes:
+    * `essentials.eco.use`:
+      * Default: op
+      * Description: Access the /eco command
+    * `essentials.eco.loan`:
+      * Default: true
+      * Description: Allow players to have negative balance
+* `essentials.essentials`:
+  * Default: op
+  * Description: See the current Essentials version
+* `essentials.extinguish`:
+  * Default: false
+  * Description: Extinguish a player
+  * Children Nodes:
+    * `essentials.extinguish.use`:
+      * Default: op
+      * Description: Extinguish yourself
+    * `essentials.extinguish.other`:
+      * Default: op
+      * Description: Extinguish other players
+* `essentials.fly`:
+  * Default: false
+  * Description: Fly in Survival or Adventure mode!
+  * Children Nodes:
+    * `essentials.fly.use`:
+      * Default: op
+      * Description: Switch your own fly mode
+    * `essentials.fly.others`:
+      * Default: op
+      * Description: Make other players fly!
+* `essentials.gamemode`:
+  * Default: op
+  * Description: Change your gamemode!
+* `essentials.geoip`:
+  * Default: false
+  * Description: GeoLocation nodes
+  * Children Nodes:
+    * `essentials.geoip.show`:
+      * Default: op
+      * Description: See other's location in the real world
+    * `essentials.geoip.hide`:
+      * Default: false
+      * Description: Hide location from other users that 'have' permissions to see it
+* `essentials.getpos`:
+  * Default: false
+  * Description: Get any player's position
+  * Children Nodes:
+    * `essentials.getpos.use`:
+      * Default: op
+      * Description: Get your position
+    * `essentials.getpos.other`:
+      * Default: op
+      * Description: Get other player's position
+* `essentials.god`:
+  * Default: false
+  * Description: Prevent a player to take any damage
+  * Children Nodes:
+    * `essentials.god.use`:
+      * Default: op
+      * Description: Prevent you to take damage
+    * `essentials.god.other`:
+      * Default: op
+      * Description: Prevent other players to take damage
+    * `essentials.god.pvp`:
+      * Default: op
+      * Description: Let you attack other players while you're in god mode
+* `essentials.hat`:
+  * Default: op
+  * Description: Get some new cool headgear!
+* `essentials.heal`:
+  * Default: false
+  * Description: Heal yourself or other players
+  * Children Nodes:
+    * `essentials.heal.use`:
+      * Default: op
+      * Description: Heal yourself
+    * `essentials.heal.other`:
+      * Default: op
+      * Description: Heal other players
+* `essentials.home`:
+  * Default: false
+  * Description: Get to your home!
+  * Children Nodes:
+    * `essentials.home.use`:
+      * Default: true
+      * Description: List or teleport to your homes
+    * `essentials.home.bed`:
+      * Default: true
+      * Description: Set a home where you last sleep
+* `essentials.item`:
+  * Default: op
+  * Description: Gives yourself an item
+* `essentials.itemdb`:
+  * Default: op
+  * Description: Let you see information attached to an item
+* `essentials.itemspawn`:
+  * Default: op
+  * Description: Let you spawn any item using /item
+  * Children Nodes:
+    * `essentials.itemspawn.item-all`:
+      * Default: op
+      * Description: Let you spawn any item
+* `essentials.jump`:
+  * Default: op
+  * Description: Teleport you to the block you're looking at
+* `essentials.kickall`:
+  * Default: op
+  * Description: Kick all the online players except the sender
+* `essentials.kill`:
+  * Default: false
+  * Description: Kill a player!
+  * Children Nodes:
+    * `essentials.kill.use`:
+      * Default: op
+      * Description: Commit to suicide
+    * `essentials.kill.other`:
+      * Default: op
+      * Description: Kill other players
+* `essentials.kit`:
+  * Default: false
+  * Description: Access to the /kit command
+  * Children Nodes:
+    * `essentials.kit.use`:
+      * Default: true
+      * Description: Access to the /kit command
+    * `essentials.kit.other`:
+      * Default: op
+      * Description: Give a kit to other players
+* `essentials.lightning`:
+  * Default: op
+  * Description: Strike a lightning!
+* `essentials.more`:
+  * Default: op
+  * Description: Get a stack of the item you're holding
+* `essentials.msg`:
+  * Default: true
+  * Description: Send private messages to other players
+* `essentials.mute`:
+  * Default: false
+  * Description: Mute a player from the chat
+  * Children Nodes:
+    * `essentials.mute.use`:
+      * Default: op
+      * Description: Mute a player from the chat
+    * `essentials.mute.exempt`:
+      * Default: op
+      * Description: Prevent a player from being muted
+    * `essentials.mute.notify`:
+      * Default: true
+      * Description: Tell a user until when is muted from the chat
+* `essentials.near`:
+  * Default: false
+  * Description: Let you search for near players
+  * Children Nodes:
+    * `essentials.near.use`:
+      * Default: op
+      * Description: Display players near to you
+    * `essentials.near.other`:
+      * Default: op
+      * Description: Let you see who is near to another player
+* `essentials.nick`:
+  * Default: false
+  * Description: Change your or others name
+  * Children Nodes:
+    * `essentials.nick.use`:
+      * Default: op
+      * Description: Change self nickname
+    * `essentials.nick.other`:
+      * Default: op
+      * Description: Change others name
+* `essentials.nuke`:
+  * Default: false
+  * Description: Spawn a thin carpet of bomb
+  * Children Nodes:
+    * `essentials.nuke.use`:
+      * Default: op
+      * Description: Spawn a thin carpet of bomb
+    * `essentials.nuke.other`:
+      * Default: op
+      * Description: Allow to spawn a nuke on other player's position
+* `essentials.oversizedstacks`:
+  * Default: op
+  * Description: Allow to get oversized stacks
+* `essentials.pay`:
+  * Default: true
+  * Description: Pay another player from your balance
+* `essentials.powertool`:
+  * Default: false
+  * Description: Allow to toggle and use PowerTool
+  * Children Nodes:
+    * `essentials.powertool.use`:
+      * Default: op
+      * Description: Access the /powertool command
+    * `essentials.powertool.append`:
+      * Default: op
+      * Description: Let you add multiple commands to the PowerTool
+* `essentials.powertooltoggle`:
+  * Default: op
+  * Description: Allow to disable PowerTool from all the items (of a player)
+* `essentials.ptime`:
+  * Default: false
+  * Description: Change your current time!
+  * Children Nodes:
+    * `essentials.ptime.use`:
+      * Default: op
+      * Description: Change your own time
+    * `essentials.ptime.other`:
+      * Default: op
+      * Description: Change other's time
+* `essentials.pvp`:
+  * Default: op
+  * Description: Toggle PvP on/off
+* `essentials.realname`:
+  * Default: op
+  * Description: See a player's realname
+* `essentials.repair`:
+  * Default: false
+  * Description: Repair the item you're holding
+  * Children Nodes:
+    * `essentials.repair.use`:
+      * Default: op
+      * Description: Access the /repair command
+    * `essentials.repair.all`:
+      * Default: op
+      * Description: Let you repair all the damaged tools/armors on your inventory
+    * `essentials.repair.armor`:
+      * Default: op
+      * Description: Let your repair the equipped armor while using /repair all
+* `essentials.reply`:
+  * Default: true
+  * Description: Allow the player to quick reply to the last player that messaged him
+* `essentials.seen`:
+  * Default: op
+  * Description: Check player's last online time
+* `essentials.sell`:
+  * Default: true
+  * Description: Sell an item with the /sell command
+* `essentials.sethome`:
+  * Default: true
+  * Description: Create/update a home
+* `essentials.setspawn`:
+  * Default: op
+  * Description: Change your server's general spawn
+* `essentials.setwarp`:
+  * Default: op
+  * Description: Create/update a warp
+* `essentials.setworth`:
+  * Default: op
+  * Description: Sets the worth of an item
+* `essentials.sign`:
+  * Default: false
+  * Description: Allow to manage special signs
+  * Children Nodes:
+    * `essentials.sign.break`:
+      * Default: false
+      * Description: Allow to remove special signs
+      * Children Nodes:
+        * `essentials.sign.break.free`:
+          * Default: op
+          * Description: Allow to remove Free signs
+        * `essentials.sign.break.gamemode`:
+          * Default: op
+          * Description: Allow to remove Gamemode signs
+        * `essentials.sign.break.heal`:
+          * Default: op
+          * Description: Allow to remove heal signs
+        * `essentials.sign.break.kit`:
+          * Default: op
+          * Description: Allow to remove kit signs
+        * `essentials.sign.break.repair`:
+          * Default: op
+          * Description: Allow to remove repair signs
+        * `essentials.sign.break.time`:
+          * Default: op
+          * Description: Allow to remove Time signs
+        * `essentials.sign.break.teleport`:
+          * Default: op
+          * Description: Allow to remove Teleport signs
+        * `essentials.sign.break.warp`:
+          * Default: op
+          * Description: Allow to remove Warp signs
+    * `essentials.sign.color`:
+      * Default: op
+      * Description: Allow to create colored signs
+    * `essentials.sign.create`:
+      * Default: false
+      * Description: Allow to create special signs
+      * Children Nodes:
+        * `essentials.sign.create.free`:
+          * Default: op
+          * Description: Allow to create Free signs
+        * `essentials.sign.create.gamemode`:
+          * Default: op
+          * Description: Allow to create Gamemode signs
+        * `essentials.sign.create.heal`:
+          * Default: op
+          * Description: Allow to create Heal signs
+        * `essentials.sign.create.kit`:
+          * Default: op
+          * Description: Allow to create Kit signs
+        * `essentials.sign.create.repair`:
+          * Default: op
+          * Description: Allow to create Repair signs
+        * `essentials.sign.create.time`:
+          * Default: op
+          * Description: Allow to create Time signs
+        * `essentials.sign.create.teleport`:
+          * Default: op
+          * Description: Allow to create Teleport signs
+        * `essentials.sign.create.warp`:
+          * Default: op
+          * Description: Allow to create Warp signs
+    * `essentials.sign.use`:
+      * Default: false
+      * Description: Allow to use special signs
+      * Children Nodes:
+        * `essentials.sign.use.free`:
+          * Default: op
+          * Description: Allow to use Free signs
+        * `essentials.sign.use.gamemode`:
+          * Default: op
+          * Description: Allow to use Gamemode signs
+        * `essentials.sign.use.heal`:
+          * Default: op
+          * Description: Allow to use Heal signs
+        * `essentials.sign.use.kit`:
+          * Default: op
+          * Description: Allow to use Kit signs
+        * `essentials.sign.use.repair`:
+          * Default: op
+          * Description: Allow to use Repair signs
+        * `essentials.sign.use.time`:
+          * Default: op
+          * Description: Allow to use Time signs
+        * `essentials.sign.use.teleport`:
+          * Default: op
+          * Description: Allow to use Teleport signs
+        * `essentials.sign.use.warp`:
+          * Default: op
+          * Description: Allow to use Warp signs
+* `essentials.spawn`:
+  * Default: false
+  * Description: Teleport to server's main spawn
+  * Children Nodes:
+    * `essentials.spawn.use`:
+      * Default: true
+      * Description: Teleport to server's spawn position
+    * `essentials.spawn.other`:
+      * Default: op
+      * Description: Teleport others to the server's main spawn
+* `essentials.sudo`:
+  * Default: false
+  * Description: Run a command as another player
+  * Children Nodes:
+    * `essentials.sudo.use`:
+      * Default: op
+      * Description: Run a command as another player
+    * `essentials.sudo.exempt`:
+      * Default: false
+      * Description: Prevent from being Sudo'ed
+* `essentials.suicide`:
+  * Default: op
+  * Description: Kill yourself
+* `essentials.tpa`:
+  * Default: true
+  * Description: Request a player to teleport to its position
+* `essentials.tpaccept`:
+  * Default: true
+  * Description: Accept a Teleport Request
+* `essentials.tpahere`:
+  * Default: true
+  * Description: Request a player to teleport to your position
+* `essentials.tpall`:
+  * Default: op
+  * Description: Teleport all the online players to you
+* `essentials.tpdeny`:
+  * Default: true
+  * Description: Decline a Teleport Request
+* `essentials.tphere`:
+  * Default: op
+  * Description: Teleport another player to you
+* `essentials.tempban`:
+  * Default: op
+  * Description: Temporary bans a player
+* `essentials.top`:
+  * Default: op
+  * Description: Teleport to the highest block above you
+* `essentials.tree`:
+  * Default: op
+  * Description: Spawns a tree
+* `essentials.unlimited`:
+  * Default: false
+  * Description: Allow the player to place unlimited blocks
+  * Children Nodes:
+    * `essentials.unlimited.use`:
+      * Default: op
+      * Description: Access the /unlimited command
+    * `essentials.unlimited.other`:
+      * Default: op
+      * Description: Allow to enable unlimited placing of blocks to other players
+* `essentials.update`:
+  * Default: false
+  * Description: Allow to update EssentialsPE to the latest available version, or to check if there is one available
+  * Children Nodes:
+    * `essentials.update.use`:
+      * Default: op
+      * Description: Allow to update EssentialsPE with the '/essentials update' command 
+    * `essentials.update.notify`:
+      * Default: op
+      * Description: Get notified when a new version of EssentialsPE if found
+* `essentials.vanish`:
+  * Default: false
+  * Description: Hide yourself or another player
+  * Children Nodes:
+    * `essentials.vanish.use`:
+      * Default: op
+      * Description: Hide yourself from other players
+    * `essentials.vanish.other`:
+      * Default: op
+      * Description: Hide other players
+    * `essentials.vanish.pvp`:
+      * Default: op
+      * Description: Let you attack other players while you're vanished
+* `essentials.warp`:
+  * Default: false
+  * Description: Teleport to a warp
+  * Children Nodes:
+    * `essentials.warp.use`:
+      * Default: true
+      * Description: Teleport to a warp
+    * `essentials.warp.other`:
+      * Default: op
+      * Description: Teleport other players to a warp
+* `essentials.whois`:
+  * Default: true
+  * Description: Display information about a player
+* `essentials.world`:
+  * Default: op
+  * Description: Teleport to another world
+* `essentials.worth`:
+  * Default: true
+  * Description: Get the price of an item
