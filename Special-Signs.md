@@ -1,4 +1,6 @@
-EssentialsPE adds a bunch of special signs. Special signs are signs that make code execute when tapping on the sign. Every permission in this list is for op by default, and can be given to anyone with a plugin manager plugin. Only the 'use' permissions from the economy signs are default true.
+EssentialsPE adds a bunch of special signs. Special signs are signs that make code execute when tapping on the sign. Every permission in this list is for op by default, and can be given to anyone with a plugin manager plugin. Only the 'use' permissions from the economy signs are default true.   
+
+Lines that are not required to make a special sign can be written with anything you want.
 
 The following special signs in EssentialsPE are available:
 
@@ -54,3 +56,46 @@ The following special signs in EssentialsPE are available:
     * `essentials.sign.create.repair`
     * `essentials.sign.use.repair`
     * `essentials.sign.break.repair`
+
+* `Time signs`
+  * Time signs allow you to change the time when tapping it.
+  * Time signs can be made like this:
+    * `[Time]`
+    * `Night/Day`
+  * Permissions:
+    * `essentials.sign.create.time`
+    * `essentials.sign.use.time`
+    * `essentials.sign.break.time`
+
+* `Teleport signs`
+  * Teleport signs allow you to teleport to a location when tapping it.
+  * Teleport signs can be made like this:
+    * `[Teleport]`
+    * `X Coordinate`
+    * `Y Coordinate`
+    * `Z Coordinate`
+  * Permissions:
+    * `essentials.sign.create.teleport`
+    * `essentials.sign.use.teleport`
+    * `essentials.sign.break.teleport`
+
+* `Warp signs`
+  * Warp signs allow you to teleport to a warp when tapping it.
+  * Warp signs can be made like this:
+    * `[Warp]`
+    * `Warp name`
+  * Permissions:
+    * `essentials.sign.create.warp`
+    * `essentials.sign.use.warp`
+    * `essentials.sign.break.warp`
+
+* `Balance signs`
+  * Balance signs allow you to see your balance when tapping it.
+  * Balance signs can be made like this:
+    * `[Balance]`
+  * Permissions:
+    * `essentials.sign.create.balance`
+    * `essentials.sign.use.balance`
+    * `essentials.sign.break.balance`
+
+* `Balance Top signs`
