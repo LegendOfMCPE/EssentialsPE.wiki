@@ -98,4 +98,35 @@ The following special signs in EssentialsPE are available:
     * `essentials.sign.use.balance`
     * `essentials.sign.break.balance`
 
-* `Balance Top signs`
+* `BalanceTop signs`
+  * BalanceTop signs allow you to see the top 5 balances from people when tapping it.
+  * BalanceTop signs can be made like this:
+    * `[BalanceTop]`
+  * Permissions:
+    * `essentials.sign.create.balancetop`
+    * `essentials.sign.use.balancetop`
+    * `essentials.sign.break.balancetop`
+
+* `Buy signs`
+  * Buy signs allow you to exchange your money for items when tapping it.
+  * Buy signs can be made like this:
+    * `[Buy]`
+    * `Item (ID/Name)`
+    * `Amount`
+    * `Price`
+  * Permissions:
+    * `essentials.sign.create.buy`
+    * `essentials.sign.use.buy`
+    * `essentials.sign.break.buy`
+
+* `Sell signs`
+  * Sell signs allow you to exchange items for money when tapping it.
+  * Sell signs can be made like this:
+    * `[Sell]`
+    * `Item (ID/Name)`
+    * `Amount`
+    * `Price`
+  * Permissions:
+    * `essentials.sign.create.sell`
+    * `essentials.sign.use.sell`
+    * `essentials.sign.break.sell`
