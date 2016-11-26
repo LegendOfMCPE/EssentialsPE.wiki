@@ -1,6 +1,6 @@
 EssentialsPE adds a bunch of special signs. Special signs are signs that make code execute when tapping on the sign. Every permission in this list is for op by default, and can be given to anyone with a plugin manager plugin. Only the 'use' permissions from the economy signs are default true.   
 
-Lines that are not required to make a special sign can be written with anything you want.
+Lines that are not required to make a special sign can be written with anything you want. Adding a number at the first open line of a special sign will make it a price if economy is enabled. People will have to pay this price to use the sign, unless they have the permission `essentials.sign.nopay`.
 
 The following special signs in EssentialsPE are available:
 
